@@ -1,7 +1,250 @@
 {
-  "lastUpdate": "2026-11-30T12:45:03.453Z",
-  "totalIssues": 728,
+  "lastUpdate": "2026-12-01T20:13:55.782Z",
+  "totalIssues": 730,
   "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8414048",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8414048",
+      "key": "BURC-1048",
+      "fields": {
+        "summary": "Cierre Diciembre 2026",
+        "created": "2026-11-30T16:35:03.595-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
+          },
+          "displayName": "Camila Vasquez Ferreros",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "CDG_CL"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8414045",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8414045",
+      "key": "BURC-1047",
+      "fields": {
+        "summary": "Cierre Noviembre 2026",
+        "created": "2026-11-30T16:34:30.250-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
+          },
+          "displayName": "Camila Vasquez Ferreros",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "CDG_CL"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8414032",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8414032",
+      "key": "BURC-1046",
+      "fields": {
+        "summary": "Cierre Móvil",
+        "created": "2026-11-30T16:28:42.449-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
+          },
+          "displayName": "Camila Vasquez Ferreros",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/1",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/highest_new.svg",
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "CDG_CL",
+          "Habitual"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8414031",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8414031",
+      "key": "BURC-1045",
+      "fields": {
+        "summary": "Provisión de Aportes Septiembre 26",
+        "created": "2026-11-30T16:28:38.577-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
+          },
+          "displayName": "Camila Vasquez Ferreros",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "CDG_CL",
+          "Habitual"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8414030",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8414030",
+      "key": "BURC-1044",
+      "fields": {
+        "summary": "Correr Modelos (Cami) Septiembre26",
+        "created": "2026-11-30T16:28:37.518-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
+          },
+          "displayName": "Camila Vasquez Ferreros",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/1",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/highest_new.svg",
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "CDG_CL",
+          "Habitual"
+        ]
+      }
+    },
     {
       "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
       "id": "8410859",
@@ -92,7 +335,20 @@
         "summary": "Testeos de EPM Gek",
         "created": "2026-11-25T09:16:54.952-0300",
         "resolutiondate": null,
-        "assignee": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
+          "accountId": "627d588281d82e00680c941d",
+          "avatarUrls": {
+            "48x48": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "24x24": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "16x16": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "32x32": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png"
+          },
+          "displayName": "Ricardo Queglas Cartes",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
         "priority": {
           "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
@@ -100,11 +356,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
+          "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -137,54 +393,6 @@
             "32x32": "https://secure.gravatar.com/avatar/1440ded50ef62f0969a7281899c6f035?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FMC-5.png"
           },
           "displayName": "Maximiliano Contador Clunes",
-          "active": true,
-          "timeZone": "America/Santiago",
-          "accountType": "atlassian"
-        },
-        "priority": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
-          "name": "High",
-          "id": "2"
-        },
-        "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
-          "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
-          }
-        },
-        "labels": [
-          "CDG_CL"
-        ]
-      }
-    },
-    {
-      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
-      "id": "8404968",
-      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8404968",
-      "key": "BURC-1039",
-      "fields": {
-        "summary": "Integración Claude con Jira para Camila",
-        "created": "2026-11-24T11:50:35.023-0300",
-        "resolutiondate": null,
-        "assignee": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
-          },
-          "displayName": "Camila Vasquez Ferreros",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -688,7 +896,7 @@
       "self": "https://tdentel.atlassian.net/rest/api/3/issue/8403224",
       "key": "BURC-1028",
       "fields": {
-        "summary": "Status del maestro de productos en Oracle (input crítico para EPM GEK)",
+        "summary": "seguimiento del maestro de productos en Oracle (input crítico para EPM GEK)",
         "created": "2026-11-23T16:34:28.808-0300",
         "resolutiondate": null,
         "assignee": {
@@ -712,107 +920,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
+          "description": "Requerimiento en análisis",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
-          "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
-          }
-        },
-        "labels": [
-          "CDG_CL"
-        ]
-      }
-    },
-    {
-      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
-      "id": "8403205",
-      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8403205",
-      "key": "BURC-1027",
-      "fields": {
-        "summary": "Eliminar viajes a Perú del presupuesto de gastos Plan 2027-2029",
-        "created": "2026-11-23T16:30:24.324-0300",
-        "resolutiondate": null,
-        "assignee": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
-          },
-          "displayName": "Camila Vasquez Ferreros",
-          "active": true,
-          "timeZone": "America/Santiago",
-          "accountType": "atlassian"
-        },
-        "priority": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
-          "name": "High",
-          "id": "2"
-        },
-        "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
-          "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
-          }
-        },
-        "labels": [
-          "CDG_CL"
-        ]
-      }
-    },
-    {
-      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
-      "id": "8403204",
-      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8403204",
-      "key": "BURC-1026",
-      "fields": {
-        "summary": "Eliminar viajes a Perú del presupuesto de gastos Plan 2027-2029",
-        "created": "2026-11-23T16:30:15.136-0300",
-        "resolutiondate": null,
-        "assignee": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
-          "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/CF-1.png"
-          },
-          "displayName": "Camila Vasquez Ferreros",
-          "active": true,
-          "timeZone": "America/Santiago",
-          "accountType": "atlassian"
-        },
-        "priority": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
-          "name": "High",
-          "id": "2"
-        },
-        "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Análisis",
+          "id": "14255",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -832,7 +944,7 @@
       "self": "https://tdentel.atlassian.net/rest/api/3/issue/8403201",
       "key": "BURC-1025",
       "fields": {
-        "summary": "Reserva de horas pruebas de datos: integración Lakehouse con EPM GEK",
+        "summary": "pruebas de datos: integración Lakehouse con EPM GEK",
         "created": "2026-11-23T16:30:01.599-0300",
         "resolutiondate": null,
         "assignee": {
@@ -856,11 +968,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -2382,17 +2494,17 @@
           "id": "1"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -6796,17 +6908,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -7662,17 +7774,17 @@
           "id": "1"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -18861,7 +18973,7 @@
       "fields": {
         "summary": "Vista por segmento",
         "created": "2026-06-22T16:41:47.766-0400",
-        "resolutiondate": null,
+        "resolutiondate": "2026-11-30T16:36:12.186-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
           "accountId": "70121:95fb0e8e-c7b1-4c84-813e-2113ce7dc86c",
@@ -18883,17 +18995,17 @@
           "id": "1"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
