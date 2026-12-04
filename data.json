@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T01:24:18.402Z",
+  "lastUpdate": "2026-12-04T03:47:16.984Z",
   "totalIssues": 730,
   "issues": [
     {
@@ -1627,12 +1627,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -1675,12 +1675,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -1723,12 +1723,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -1771,12 +1771,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -2428,12 +2428,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -5835,12 +5835,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -5883,12 +5883,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -6555,12 +6555,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -6989,12 +6989,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -8910,12 +8910,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9006,12 +9006,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9054,12 +9054,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9102,12 +9102,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9150,12 +9150,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9198,12 +9198,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9246,12 +9246,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9294,12 +9294,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -9390,12 +9390,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -11168,12 +11168,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -12272,12 +12272,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -12320,12 +12320,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -12368,12 +12368,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -13700,12 +13700,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -14528,12 +14528,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -14672,12 +14672,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -14962,12 +14962,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -15010,12 +15010,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -15058,12 +15058,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -15106,12 +15106,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -15929,12 +15929,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -16073,12 +16073,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -16361,12 +16361,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -16505,12 +16505,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -16649,12 +16649,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -16937,12 +16937,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -17081,12 +17081,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -17273,12 +17273,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -17369,12 +17369,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -17417,12 +17417,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -19815,12 +19815,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -19863,12 +19863,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -19911,12 +19911,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -19959,12 +19959,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -21955,12 +21955,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -22003,12 +22003,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -22049,12 +22049,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -22097,12 +22097,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -22143,12 +22143,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -22191,12 +22191,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -24812,12 +24812,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -25836,12 +25836,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -25882,12 +25882,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -26208,12 +26208,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -26254,12 +26254,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -27186,12 +27186,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -27232,12 +27232,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -27278,12 +27278,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -29259,12 +29259,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -29305,12 +29305,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30231,12 +30231,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30277,12 +30277,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30323,12 +30323,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30369,12 +30369,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30415,12 +30415,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30461,12 +30461,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30553,12 +30553,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30599,12 +30599,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30645,12 +30645,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -30691,12 +30691,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=6317b620b433b060db56f70e",
           "accountId": "6317b620b433b060db56f70e",
           "avatarUrls": {
-            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png",
-            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRR-1.png"
+            "48x48": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
-          "displayName": "Rafo Jair Llanos Ramirez",
+          "displayName": "Rafo Llanos",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -33308,12 +33308,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -33400,12 +33400,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -33908,12 +33908,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -34000,12 +34000,12 @@
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=622a02a794f7e20069025897",
           "accountId": "622a02a794f7e20069025897",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RB-6.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/RV-6.png"
           },
-          "displayName": "Rodrigo Velarde Ballivian",
+          "displayName": "Rodrigo Velarde",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
