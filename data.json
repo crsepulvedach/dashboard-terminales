@@ -1,7 +1,55 @@
 {
-  "lastUpdate": "2026-12-08T13:50:53.201Z",
-  "totalIssues": 730,
+  "lastUpdate": "2026-12-09T15:48:39.186Z",
+  "totalIssues": 731,
   "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8423507",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8423507",
+      "key": "BURC-1049",
+      "fields": {
+        "summary": "Prueba mcp-Jira",
+        "created": "2026-12-09T10:23:43.142-0300",
+        "resolutiondate": "2026-12-09T12:32:01.586-0300",
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
+          "accountId": "627d588281d82e00680c941d",
+          "avatarUrls": {
+            "48x48": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "24x24": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "16x16": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png",
+            "32x32": "https://secure.gravatar.com/avatar/e53f30b87dc0d17e75728877c7f30724?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRC-3.png"
+          },
+          "displayName": "Ricardo Queglas Cartes",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "Cancelado",
+          "id": "11743",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
+          }
+        },
+        "labels": [
+          "CDG_CL"
+        ]
+      }
+    },
     {
       "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
       "id": "8414048",
@@ -370,7 +418,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -610,7 +659,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -658,7 +708,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -838,7 +889,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -886,7 +938,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -934,7 +987,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -982,7 +1036,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -1030,7 +1085,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -2557,7 +2613,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -2653,7 +2710,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -2749,7 +2807,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -10724,7 +10783,8 @@
           }
         },
         "labels": [
-          "CDG_CL"
+          "CDG_CL",
+          "Planning"
         ]
       }
     },
@@ -23175,7 +23235,7 @@
       "fields": {
         "summary": "Revisar Flash 4to día hábil",
         "created": "2026-05-04T08:56:09.880-0400",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-09T12:34:33.564-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
           "accountId": "627d588281d82e00680c941d",
@@ -23197,17 +23257,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -24497,17 +24557,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -24947,7 +25007,7 @@
       "fields": {
         "summary": "Descripción campos SAP para reportes",
         "created": "2026-03-25T10:17:58.218-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-09T12:34:28.178-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
           "accountId": "627d588281d82e00680c941d",
@@ -24969,17 +25029,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
+          "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -25689,7 +25749,7 @@
       "fields": {
         "summary": "Formato Cierre Resultados y Efectos SS y ACC",
         "created": "2026-03-19T09:49:48.476-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-09T12:34:23.057-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
           "accountId": "627d588281d82e00680c941d",
@@ -25711,17 +25771,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -26295,7 +26355,7 @@
       "fields": {
         "summary": "[CH-PE] Avance Proyección Obsolescencia (Semanal)",
         "created": "2026-03-11T09:04:06.764-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-09T12:34:17.806-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
           "accountId": "627d588281d82e00680c941d",
@@ -26317,17 +26377,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
+          "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -26574,7 +26634,7 @@
       "fields": {
         "summary": "Carga NMC de Outlook 3+9 2026",
         "created": "2026-03-09T12:32:19.969-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-09T12:34:12.655-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=627d588281d82e00680c941d",
           "accountId": "627d588281d82e00680c941d",
@@ -26596,17 +26656,17 @@
           "id": "3"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
