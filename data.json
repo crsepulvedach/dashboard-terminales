@@ -1,7 +1,55 @@
 {
-  "lastUpdate": "2026-12-10T13:47:37.588Z",
-  "totalIssues": 716,
+  "lastUpdate": "2026-12-10T13:54:42.816Z",
+  "totalIssues": 717,
   "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8425969",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8425969",
+      "key": "BURC-1076",
+      "fields": {
+        "summary": "Automatización Calendario TM con IA",
+        "created": "2026-12-10T10:48:54.874-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A48c71839-9913-4c52-a842-4ce353c22b7f",
+          "accountId": "712020:48c71839-9913-4c52-a842-4ce353c22b7f",
+          "avatarUrls": {
+            "48x48": "https://secure.gravatar.com/avatar/16d35b692854a962800d9d823fad8e20?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FCD-4.png",
+            "24x24": "https://secure.gravatar.com/avatar/16d35b692854a962800d9d823fad8e20?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FCD-4.png",
+            "16x16": "https://secure.gravatar.com/avatar/16d35b692854a962800d9d823fad8e20?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FCD-4.png",
+            "32x32": "https://secure.gravatar.com/avatar/16d35b692854a962800d9d823fad8e20?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FCD-4.png"
+          },
+          "displayName": "Catalina Rivadeneira Donoso",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "Planning"
+        ]
+      }
+    },
     {
       "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
       "id": "8425932",
