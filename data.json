@@ -1,7 +1,186 @@
 {
-  "lastUpdate": "2026-12-10T13:54:42.816Z",
-  "totalIssues": 717,
+  "lastUpdate": "2026-12-10T17:33:23.400Z",
+  "totalIssues": 721,
   "issues": [
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8426364",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8426364",
+      "key": "BURC-1080",
+      "fields": {
+        "summary": "Evidencias de Logística : recepcion y entrega a canal de iphone 18/18e",
+        "created": "2026-12-10T12:59:30.285-0300",
+        "resolutiondate": null,
+        "assignee": null,
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
+          "description": "Requerimiento en análisis",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "En Análisis",
+          "id": "14255",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": []
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8426336",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8426336",
+      "key": "BURC-1079",
+      "fields": {
+        "summary": "Proyecto Vendors",
+        "created": "2026-12-10T12:47:58.102-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A0665a780-ecb8-4699-862d-967b70ea8278",
+          "accountId": "712020:0665a780-ecb8-4699-862d-967b70ea8278",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png"
+          },
+          "displayName": "Karla Haro Muñico",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "En Curso",
+          "id": "12207",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "Planning",
+          "Supply"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8426019",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8426019",
+      "key": "BURC-1078",
+      "fields": {
+        "summary": "Flujo de eSIM",
+        "created": "2026-12-10T11:12:43.412-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A0665a780-ecb8-4699-862d-967b70ea8278",
+          "accountId": "712020:0665a780-ecb8-4699-862d-967b70ea8278",
+          "avatarUrls": {
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png"
+          },
+          "displayName": "Karla Haro Muñico",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "Planning",
+          "Supply"
+        ]
+      }
+    },
+    {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "8425997",
+      "self": "https://tdentel.atlassian.net/rest/api/3/issue/8425997",
+      "key": "BURC-1077",
+      "fields": {
+        "summary": "Automatización Calendario ACC con IA",
+        "created": "2026-12-10T11:01:29.663-0300",
+        "resolutiondate": null,
+        "assignee": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3Acfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
+          "accountId": "712020:cfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
+          "avatarUrls": {
+            "48x48": "https://secure.gravatar.com/avatar/8811a0ce99f1c74a2c84996b43c5777b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FMA-1.png",
+            "24x24": "https://secure.gravatar.com/avatar/8811a0ce99f1c74a2c84996b43c5777b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FMA-1.png",
+            "16x16": "https://secure.gravatar.com/avatar/8811a0ce99f1c74a2c84996b43c5777b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FMA-1.png",
+            "32x32": "https://secure.gravatar.com/avatar/8811a0ce99f1c74a2c84996b43c5777b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FMA-1.png"
+          },
+          "displayName": "Mauricio Calderon Aranguiz",
+          "active": true,
+          "timeZone": "America/Santiago",
+          "accountType": "atlassian"
+        },
+        "priority": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/priorities/high_new.svg",
+          "name": "High",
+          "id": "2"
+        },
+        "status": {
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "description": "",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
+          "name": "POR HACER",
+          "id": "12777",
+          "statusCategory": {
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        },
+        "labels": [
+          "Planning"
+        ]
+      }
+    },
     {
       "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
       "id": "8425969",
@@ -1208,7 +1387,7 @@
       "fields": {
         "summary": "[CH-PE] Cierre Obsolescencia Equipos",
         "created": "2026-11-17T16:41:04.197-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:03.636-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1230,17 +1409,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1304,7 +1483,7 @@
       "fields": {
         "summary": "Obsolescencia Futura de Adelantos",
         "created": "2026-11-16T13:00:10.218-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:30.524-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1326,17 +1505,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1352,7 +1531,7 @@
       "fields": {
         "summary": "Matriz de Acciones Comerciales - Obsolescencia",
         "created": "2026-11-16T13:00:03.704-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:26.697-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1374,17 +1553,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1400,7 +1579,7 @@
       "fields": {
         "summary": "Cierre Septiembre Obsolescencia 26 - Todas Líneas de Negocio",
         "created": "2026-11-16T13:00:01.909-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:14.509-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1422,17 +1601,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1448,7 +1627,7 @@
       "fields": {
         "summary": "Proyección Obsolescencia ACC",
         "created": "2026-11-16T13:00:00.986-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:21.712-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1470,17 +1649,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1496,7 +1675,7 @@
       "fields": {
         "summary": "Proyección Obsolescencia TM",
         "created": "2026-11-16T12:59:59.842-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:17.612-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1518,17 +1697,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1544,7 +1723,7 @@
       "fields": {
         "summary": "CPFR Seminuevos",
         "created": "2026-11-16T12:59:58.702-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:12.386-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -1566,17 +1745,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1614,11 +1793,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -1825,15 +2004,15 @@
         "created": "2026-11-09T10:41:13.500-0300",
         "resolutiondate": null,
         "assignee": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A0665a780-ecb8-4699-862d-967b70ea8278",
-          "accountId": "712020:0665a780-ecb8-4699-862d-967b70ea8278",
+          "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=70121%3A025777d2-89b4-4b8e-b10d-d2a03c51ce0c",
+          "accountId": "70121:025777d2-89b4-4b8e-b10d-d2a03c51ce0c",
           "avatarUrls": {
-            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
-            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
-            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png",
-            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/KM-2.png"
+            "48x48": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/P-1.png",
+            "24x24": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/P-1.png",
+            "16x16": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/P-1.png",
+            "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/P-1.png"
           },
-          "displayName": "Karla Haro Muñico",
+          "displayName": "Pricila",
           "active": true,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
@@ -1872,7 +2051,7 @@
       "fields": {
         "summary": "Packaging Apple PE",
         "created": "2026-11-09T10:39:01.424-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:14:00.755-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A0665a780-ecb8-4699-862d-967b70ea8278",
           "accountId": "712020:0665a780-ecb8-4699-862d-967b70ea8278",
@@ -1894,17 +2073,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1943,11 +2122,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -1992,11 +2171,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -2041,11 +2220,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -2867,7 +3046,7 @@
       "fields": {
         "summary": "Seguimiento Marketplace TV",
         "created": "2026-10-06T09:36:42.816-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:02:32.306-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3Acfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
           "accountId": "712020:cfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
@@ -2889,17 +3068,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -3396,7 +3575,7 @@
       "fields": {
         "summary": "Buyback / Reacondicionados: Asegurar flujo constante de producción y salidas de equipos",
         "created": "2026-10-05T11:09:31.069-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:13:55.149-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A0665a780-ecb8-4699-862d-967b70ea8278",
           "accountId": "712020:0665a780-ecb8-4699-862d-967b70ea8278",
@@ -3418,17 +3597,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -9168,7 +9347,7 @@
       "fields": {
         "summary": "Salidas diarias",
         "created": "2026-09-08T09:52:03.490-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:02:28.031-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3Acfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
           "accountId": "712020:cfdbe4c3-f022-4f90-8d7a-daf4da4846fb",
@@ -9190,17 +9369,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -10752,7 +10931,7 @@
       "fields": {
         "summary": "Nueva Matriz Protección",
         "created": "2026-09-01T10:19:42.457-0400",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:45.770-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -10774,17 +10953,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -12097,7 +12276,7 @@
       "fields": {
         "summary": "Zoom Stock Bodegas PPVV (Comerciales y No Comerciales)",
         "created": "2026-08-20T11:58:04.204-0400",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-10T11:09:38.574-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A4f1e9513-a090-4de8-a431-3787b21889b4",
           "accountId": "712020:4f1e9513-a090-4de8-a431-3787b21889b4",
@@ -12119,17 +12298,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
-          "description": "",
-          "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/10201",
+          "description": "This was auto-generated by JIRA Service Desk during workflow import",
+          "iconUrl": "https://tdentel.atlassian.net/images/icons/status_generic.gif",
+          "name": "Finalizado",
+          "id": "10201",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
