@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-11T12:17:11.962Z",
+  "lastUpdate": "2026-12-11T12:25:50.291Z",
   "totalIssues": 721,
   "issues": [
     {
@@ -1058,7 +1058,7 @@
       "fields": {
         "summary": "CLONE - Provisión Ordenes Rechazadas",
         "created": "2026-11-24T09:53:52.980-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-11T09:25:07.353-0300",
         "assignee": null,
         "priority": {
           "self": "https://tdentel.atlassian.net/rest/api/3/priority/2",
@@ -1067,17 +1067,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/14255",
-          "description": "Requerimiento en análisis",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
+          "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Análisis",
-          "id": "14255",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
@@ -1093,7 +1093,7 @@
       "fields": {
         "summary": "Base BI GEK Chile",
         "created": "2026-11-24T09:41:49.554-0300",
-        "resolutiondate": null,
+        "resolutiondate": "2026-12-11T09:23:00.970-0300",
         "assignee": {
           "self": "https://tdentel.atlassian.net/rest/api/3/user?accountId=712020%3A2a89dcdc-7868-470d-b08c-7401699d0a35",
           "accountId": "712020:2a89dcdc-7868-470d-b08c-7401699d0a35",
@@ -1116,17 +1116,17 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/11743",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "En Curso",
-          "id": "12207",
+          "name": "Cancelado",
+          "id": "11743",
           "statusCategory": {
-            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
-            "id": 4,
-            "key": "indeterminate",
-            "colorName": "yellow",
-            "name": "In Progress"
+            "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/3",
+            "id": 3,
+            "key": "done",
+            "colorName": "green",
+            "name": "Done"
           }
         },
         "labels": [
