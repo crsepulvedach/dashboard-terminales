@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-13T16:54:32.267Z",
+  "lastUpdate": "2026-12-14T18:17:50.244Z",
   "totalIssues": 721,
   "issues": [
     {
@@ -211,11 +211,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -259,11 +259,11 @@
           "id": "2"
         },
         "status": {
-          "self": "https://tdentel.atlassian.net/rest/api/3/status/12777",
+          "self": "https://tdentel.atlassian.net/rest/api/3/status/12207",
           "description": "",
           "iconUrl": "https://tdentel.atlassian.net/images/icons/statuses/generic.png",
-          "name": "POR HACER",
-          "id": "12777",
+          "name": "En Curso",
+          "id": "12207",
           "statusCategory": {
             "self": "https://tdentel.atlassian.net/rest/api/3/statuscategory/4",
             "id": 4,
@@ -2342,7 +2342,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -3977,7 +3977,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4025,7 +4025,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4073,7 +4073,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4121,7 +4121,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4169,7 +4169,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4217,7 +4217,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4265,7 +4265,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4313,7 +4313,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4361,7 +4361,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4505,7 +4505,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4841,7 +4841,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4889,7 +4889,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4937,7 +4937,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -4985,7 +4985,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5033,7 +5033,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5081,7 +5081,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5129,7 +5129,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5177,7 +5177,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5225,7 +5225,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5273,7 +5273,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5321,7 +5321,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5369,7 +5369,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5417,7 +5417,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5465,7 +5465,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -5513,7 +5513,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7003,7 +7003,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7051,7 +7051,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7099,7 +7099,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7147,7 +7147,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7195,7 +7195,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7243,7 +7243,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7291,7 +7291,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7339,7 +7339,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7532,7 +7532,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7580,7 +7580,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7628,7 +7628,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7676,7 +7676,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7724,7 +7724,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7772,7 +7772,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7820,7 +7820,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7868,7 +7868,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7916,7 +7916,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -7964,7 +7964,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8012,7 +8012,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8060,7 +8060,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8108,7 +8108,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8156,7 +8156,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8204,7 +8204,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8252,7 +8252,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8300,7 +8300,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8348,7 +8348,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8396,7 +8396,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -8492,7 +8492,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11231,7 +11231,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11423,7 +11423,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11471,7 +11471,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11567,7 +11567,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11711,7 +11711,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -11807,7 +11807,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -13283,7 +13283,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -13430,7 +13430,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14111,7 +14111,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14255,7 +14255,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14545,7 +14545,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14593,7 +14593,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14641,7 +14641,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -14689,7 +14689,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15368,7 +15368,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15416,7 +15416,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15464,7 +15464,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15560,7 +15560,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15608,7 +15608,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15800,7 +15800,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15848,7 +15848,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15896,7 +15896,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -15992,7 +15992,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16136,7 +16136,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16280,7 +16280,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16328,7 +16328,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16472,7 +16472,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16616,7 +16616,7 @@
             "32x32": "https://secure.gravatar.com/avatar/75c3d564d8d92db808b2a91e29b9b9f0?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FDA-0.png"
           },
           "displayName": "Diegoestephano Abregu",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16760,7 +16760,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -16904,7 +16904,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -17048,7 +17048,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -19398,7 +19398,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -19446,7 +19446,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -19494,7 +19494,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -19542,7 +19542,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21538,7 +21538,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21586,7 +21586,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21632,7 +21632,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21680,7 +21680,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21726,7 +21726,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21774,7 +21774,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21820,7 +21820,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -21868,7 +21868,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -24017,7 +24017,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -24347,7 +24347,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -24395,7 +24395,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -25325,7 +25325,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -25419,7 +25419,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -25465,7 +25465,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -25791,7 +25791,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -25837,7 +25837,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -26769,7 +26769,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -26815,7 +26815,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -26861,7 +26861,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -28378,7 +28378,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -28424,7 +28424,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -28842,7 +28842,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -28888,7 +28888,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29584,7 +29584,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29630,7 +29630,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29676,7 +29676,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29722,7 +29722,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29768,7 +29768,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29814,7 +29814,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29860,7 +29860,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29906,7 +29906,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29952,7 +29952,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -29998,7 +29998,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30044,7 +30044,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30136,7 +30136,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30182,7 +30182,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30228,7 +30228,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30274,7 +30274,7 @@
             "32x32": "https://secure.gravatar.com/avatar/35dd4d465ca2def9dbdb4dfa6fca203f?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRL-1.png"
           },
           "displayName": "Rafo Llanos",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30506,7 +30506,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -30696,7 +30696,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -31593,7 +31593,7 @@
             "32x32": "https://avatar-management--avatars.us-west-2.prod.public.atl-paas.net/initials/MC-1.png"
           },
           "displayName": "Miguel Chavez",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -33259,7 +33259,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
@@ -33399,7 +33399,7 @@
             "32x32": "https://secure.gravatar.com/avatar/de84db62739f842fb6a6399122ecc70b?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FAL-5.png"
           },
           "displayName": "Andrea Luna",
-          "active": true,
+          "active": false,
           "timeZone": "America/Santiago",
           "accountType": "atlassian"
         },
