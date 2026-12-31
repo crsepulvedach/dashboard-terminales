@@ -1,12 +1,21 @@
-name: Update Jira Data Review
+name: Update Jira Data (sanitized)
+
 on:
   schedule:
-    - cron: '0 3 * * *' # Se ejecuta cada día automáticamente
-  workflow_dispatch: # Permite ejecutarlo manualmente con un botón
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jira-data-sync
+  cancel-in-progress: false
 
 jobs:
-  build:
+  sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -16,17 +25,24 @@ jobs:
         with:
           node-version: 20
 
-      - name: Fetch Data from Jira
+      - name: Fetch data from Jira (sanitized)
         run: node scripts/fetch-jira.js
         env:
           JIRA_DOMAIN: ${{ secrets.JIRA_DOMAIN }}
           JIRA_EMAIL: ${{ secrets.JIRA_EMAIL }}
-          JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}  
+          JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}
+          JIRA_PROJECT_KEY: ${{ secrets.JIRA_PROJECT_KEY }}
+          # Set to "true" only for private/internal use cases that explicitly require names.
+          INCLUDE_ASSIGNEE_NAMES: "false"
 
-      - name: Commit and Push
+      - name: Commit and push sanitized data
         run: |
-          git config --global user.name "JiraDataBot"
-          git config --global user.email "bot@github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data.json
-          git commit -m "Actualización automática de datos Jira" || exit 0
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update sanitized Jira snapshot"
           git push

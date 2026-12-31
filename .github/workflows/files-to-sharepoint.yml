@@ -1,17 +1,18 @@
 name: Publicar varios archivos en SharePoint
+
 on:
-  schedule:
-    - cron: '0 3 * * 1' # Se ejecuta cada lunes automáticamente
-  
   push:
     branches:
-      - main # Se ejecuta al hacer push a main
-  workflow_dispatch: # Permite ejecutarlo manualmente con un botón en GitHub
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   upload:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
@@ -21,39 +22,40 @@ jobs:
           WEBHOOK_URL: ${{ secrets.POWER_AUTOMATE_WEBHOOK_URL }}
           WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_SECRET_TOKEN }}
         run: |
+          set -euo pipefail
+          if [ -z "${WEBHOOK_URL:-}" ] || [ -z "${WEBHOOK_TOKEN:-}" ]; then
+            echo "Missing required SharePoint webhook secrets."
+            exit 1
+          fi
+
           ARCHIVOS=(
             "index.html"
             "styles.css"
-            "scripts.js"            
+            "scripts.js"
           )
 
           for FILE_PATH in "${ARCHIVOS[@]}"; do
-            if [ -f "$FILE_PATH" ]; then
-              FILE_NAME=$(basename "$FILE_PATH")
-              echo "Procesando y enviando: $FILE_NAME ..."
-
-              # 1. Codificar archivo en Base64
-              BASE64_CONTENT=$(base64 -w 0 "$FILE_PATH")
-
-              # 2. Armar JSON con jq
-              PAYLOAD=$(jq -n \
-                --arg fn "$FILE_NAME" \
-                --arg fc "$BASE64_CONTENT" \
-                --arg st "$WEBHOOK_TOKEN" \
-                '{fileName: $fn, fileContentBase64: $fc, secretToken: $st}')
-
-              # 3. Enviar al webhook
-              HTTP_STATUS=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$WEBHOOK_URL" \
-                -H "Content-Type: application/json" \
-                -d "$PAYLOAD")
-
-              if [ "$HTTP_STATUS" -ne 200 ] && [ "$HTTP_STATUS" -ne 202 ]; then
-                echo "❌ Error enviando $FILE_NAME (Código HTTP: $HTTP_STATUS)"
-                exit 1
-              else
-                echo "✅ $FILE_NAME enviado con éxito."
-              fi
-            else
-              echo "⚠️ El archivo $FILE_PATH no existe en la raíz, omitiendo..."
+            if [ ! -f "$FILE_PATH" ]; then
+              echo "Skipping missing file: $FILE_PATH"
+              continue
             fi
+
+            FILE_NAME=$(basename "$FILE_PATH")
+            echo "Uploading: $FILE_NAME"
+            BASE64_CONTENT=$(base64 -w 0 "$FILE_PATH")
+            PAYLOAD=$(jq -n \
+              --arg fn "$FILE_NAME" \
+              --arg fc "$BASE64_CONTENT" \
+              --arg st "$WEBHOOK_TOKEN" \
+              '{fileName: $fn, fileContentBase64: $fc, secretToken: $st}')
+
+            HTTP_STATUS=$(curl -s -o /tmp/sharepoint_response.txt -w "%{http_code}" -X POST "$WEBHOOK_URL" \
+              -H "Content-Type: application/json" \
+              -d "$PAYLOAD")
+
+            if [ "$HTTP_STATUS" -ne 200 ] && [ "$HTTP_STATUS" -ne 202 ]; then
+              echo "Upload failed for $FILE_NAME (HTTP $HTTP_STATUS)"
+              exit 1
+            fi
+            echo "Uploaded: $FILE_NAME"
           done

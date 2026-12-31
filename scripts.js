@@ -1,3 +1,12 @@
+function escapeHtml(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 const state = {
       selectedTeam: 'all',  // 'all' | 'chile' | 'peru' | 'supply'
       strategicOnly: false, // true (solo Planning) | false (visión completa)
@@ -1944,10 +1953,10 @@ const state = {
           <div class="blocker-card">
             <div style="flex: 1;">
               <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
-                <a href="https://tdentel.atlassian.net/browse/${b.key}" target="_blank" class="blocker-id">${b.key} ↗</a>
+                <a href="https://tdentel.atlassian.net/browse/${encodeURIComponent(b.key)}" target="_blank" class="blocker-id">${b.key} ↗</a>
                 <span class="blocker-desc">${b.summary}</span>
               </div>
-              <div class="blocker-root"><strong>Causa Raíz:</strong> ${b.blockerCause || 'Bloqueo reportado sin detalle de causa raíz.'}</div>
+              <div class="blocker-root"><strong>Causa Raíz:</strong> ${escapeHtml(b.blockerCause || 'Bloqueo reportado sin detalle de causa raíz.')}</div>
             </div>
             <div style="text-align: right;">
               <span class="tag-source">${b.team.toUpperCase()}</span>
@@ -2036,13 +2045,13 @@ const state = {
         
         html += `
           <tr>
-            <td><a href="https://tdentel.atlassian.net/browse/${i.key}" target="_blank" style="color: var(--accent-blue); font-weight:700; text-decoration: none;">${i.key}</a></td>
-            <td>${i.summary}</td>
+            <td><a href="https://tdentel.atlassian.net/browse/${encodeURIComponent(i.key)}" target="_blank" style="color: var(--accent-blue); font-weight:700; text-decoration: none;">${i.key}</a></td>
+            <td>${escapeHtml(i.summary)}</td>
             <td>${teamBadge}</td>
             <td>${typeBadge}</td>
             <td>${statusBadge}</td>
-            <td>${i.priority}</td>
-            <td>${i.assignee}</td>
+            <td>${escapeHtml(i.priority)}</td>
+            <td>${escapeHtml(i.assignee)}</td>
             <td>${i.ageDays} días</td>
           </tr>
         `;

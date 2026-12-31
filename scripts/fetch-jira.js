@@ -1,130 +1,138 @@
 const fs = require("fs");
 
-const domain = process.env.JIRA_DOMAIN;
-const email = process.env.JIRA_EMAIL;
-const token = process.env.JIRA_TOKEN;
+const REQUIRED_ENV = ["JIRA_DOMAIN", "JIRA_EMAIL", "JIRA_TOKEN"];
 
-const auth = Buffer
-  .from(`${email}:${token}`)
-  .toString("base64");
+function getRequiredEnv(name) {
+  const value = process.env[name];
+  if (!value || !String(value).trim()) {
+    throw new Error(`Missing required environment variable: ${name}`);
+  }
+  return String(value).trim();
+}
 
-async function fetchAllIssues() {
+function getConfig() {
+  const missing = REQUIRED_ENV.filter((name) => !process.env[name] || !String(process.env[name]).trim());
+  if (missing.length > 0) {
+    throw new Error(`Missing required environment variables: ${missing.join(", ")}`);
+  }
 
-  let allIssues = [];
+  const rawDomain = getRequiredEnv("JIRA_DOMAIN");
+  // Accept either "tdentel" or "tdentel.atlassian.net" or full https URL.
+  const domain = rawDomain
+    .replace(/^https?:\/\//i, "")
+    .replace(/\/.*$/, "")
+    .replace(/\.atlassian\.net$/i, "");
+
+  return {
+    domain,
+    email: getRequiredEnv("JIRA_EMAIL"),
+    token: getRequiredEnv("JIRA_TOKEN"),
+    projectKey: (process.env.JIRA_PROJECT_KEY || "BURC").trim(),
+  };
+}
+
+function toSafeIssue(issue) {
+  const fields = issue && issue.fields ? issue.fields : {};
+  const assignee = fields.assignee
+    ? {
+        // Keep display name only when explicitly allowed; default is anonymized.
+        displayName:
+          process.env.INCLUDE_ASSIGNEE_NAMES === "true"
+            ? fields.assignee.displayName || null
+            : null,
+      }
+    : null;
+
+  return {
+    key: issue.key || null,
+    fields: {
+      summary: fields.summary || "",
+      created: fields.created || null,
+      resolutiondate: fields.resolutiondate || null,
+      assignee,
+      priority: fields.priority ? { name: fields.priority.name || null } : null,
+      status: fields.status
+        ? {
+            name: fields.status.name || null,
+            statusCategory: fields.status.statusCategory
+              ? { name: fields.status.statusCategory.name || null }
+              : null,
+          }
+        : null,
+      labels: Array.isArray(fields.labels) ? fields.labels : [],
+    },
+  };
+}
+
+async function fetchAllIssues(config) {
+  const auth = Buffer.from(`${config.email}:${config.token}`).toString("base64");
+  const allIssues = [];
   let nextPageToken = null;
   let page = 1;
-  let seenTokens = new Set();
+  const seenTokens = new Set();
 
   while (true) {
+    const params = new URLSearchParams({
+      jql: `project = ${config.projectKey} ORDER BY created DESC`,
+      fields: "summary,status,assignee,priority,labels,created,resolutiondate",
+      maxResults: "100",
+    });
+    if (nextPageToken) params.set("nextPageToken", nextPageToken);
 
-    let url =
-      `https://${domain}.atlassian.net/rest/api/3/search/jql` +
-      `?jql=project%3DBURC%20ORDER%20BY%20created%20DESC` +
-      `&fields=summary,status,assignee,priority,labels,created,resolutiondate` +
-      `&maxResults=100`;
-
-    if (nextPageToken) {
-      url += `&nextPageToken=${encodeURIComponent(nextPageToken)}`;
-    }
-
-    console.log(`Leyendo página ${page}...`);
+    const url = `https://${config.domain}.atlassian.net/rest/api/3/search/jql?${params.toString()}`;
+    console.log(`Reading page ${page}...`);
 
     const response = await fetch(url, {
       method: "GET",
       headers: {
         Authorization: `Basic ${auth}`,
-        Accept: "application/json"
-      }
+        Accept: "application/json",
+      },
     });
 
     if (!response.ok) {
-      throw new Error(
-        `Jira respondió ${response.status} ${response.statusText}`
-      );
+      // Do not echo response body (may contain sensitive details).
+      throw new Error(`Jira request failed with status ${response.status}`);
     }
 
     const data = await response.json();
-    //console.log(JSON.stringify(data, null, 2));
-    //process.exit(0);
+    const pageIssues = Array.isArray(data.issues) ? data.issues : [];
+    console.log(`Page ${page}: ${pageIssues.length} issues`);
+    allIssues.push(...pageIssues.map(toSafeIssue));
 
-    const pageIssues = data.issues || [];
-
- /*    console.log("isLast:", data.isLast);
-    console.log("issues página:", data.issues?.length);
-    console.log("nextPageToken:", data.nextPageToken);
-    console.log(
-      `Página ${page}: ${pageIssues.length} tickets`
-    ); */
-
-    allIssues.push(...pageIssues);
-
-    // console.log("acumulado:", allIssues.length);
-
-
-    if (data.isLast === true) {
+    if (data.isLast === true || !data.nextPageToken) {
       break;
     }
-
-    if (!data.nextPageToken) {
-      console.warn(
-        "No llegó nextPageToken. Terminando extracción."
-      );
-      break;
-    }
-
-/*     console.log(
-      "token:",
-      data.nextPageToken?.substring(0, 50)
-    );
-
-    console.log(
-      "issues página:",
-      pageIssues.length,
-      "isLast:",
-      data.isLast
-    ); */
-
     if (seenTokens.has(data.nextPageToken)) {
-      console.warn("Token ya visto. Terminando extracción.");
+      console.warn("Repeated pagination token received. Stopping to avoid loop.");
       break;
     }
 
     seenTokens.add(data.nextPageToken);
     nextPageToken = data.nextPageToken;
-    page++;
+    page += 1;
   }
-
-  
 
   return allIssues;
 }
 
 (async () => {
-
   try {
-
-    const issues = await fetchAllIssues();
+    const config = getConfig();
+    const issues = await fetchAllIssues(config);
 
     const output = {
       lastUpdate: new Date().toISOString(),
       totalIssues: issues.length,
-      issues
+      projectKey: config.projectKey,
+      issues,
     };
 
-    fs.writeFileSync(
-      "data.json",
-      JSON.stringify(output, null, 2)
-    );
-
-    console.log(
-      `Extracción completada: ${issues.length} tickets`
-    );
-
+    fs.writeFileSync("data.json", JSON.stringify(output, null, 2));
+    console.log(`Extraction completed: ${issues.length} issues`);
   } catch (error) {
-
-    console.error(error);
+    const message = error instanceof Error ? error.message : "Unknown error";
+    console.error(`Extraction failed: ${message}`);
     process.exit(1);
-
   }
-
 })();

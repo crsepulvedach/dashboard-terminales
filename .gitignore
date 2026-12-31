@@ -1,3 +1,30 @@
-# Ignore node_modules and dependency directories
-script.js
-fetch-jira.js
+# Environment / secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local data exports (generated; do not commit raw Jira data)
+# data.json is intentionally NOT ignored while the sanitized workflow commits it.
+# If you switch to artifact-only publishing, uncomment the next line:
+# data.json
